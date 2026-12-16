@@ -36,7 +36,7 @@ export default function Page() {
     { id: 42, src: '/img/Gallery/Axioma7.webp', size: 'normal' },
     { id: 43, src: '/img/Gallery/Axioma8.webp', size: 'normal' },
     { id: 44, src: '/img/Gallery/Axioma9.webp', size: 'normal' },
-    { id: 45, src: '/img/Gallery/Axioma10.webp', size: 'normal' }
+    { id: 45, src: '/img/Gallery/Axioma10.webp', size: 'normal' },
   
 
    
