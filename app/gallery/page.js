@@ -26,20 +26,7 @@ export default function Page() {
     { id: 19, src: '/img/Gallery/19.webp', size: 'normal' },
     { id: 21, src: '/img/Gallery/21.webp', size: 'normal' },
     { id: 22, src: '/img/Gallery/22.webp', size: 'normal' },
-    { id: 24, src: '/img/Gallery/24.webp', size: 'normal' },
-    { id: 36, src: '/img/Gallery/Axioma1.webp', size: 'normal' },
-    { id: 37, src: '/img/Gallery/Axioma2.webp', size: 'normal' },
-    { id: 38, src: '/img/Gallery/Axioma3.webp', size: 'normal' },
-    { id: 39, src: '/img/Gallery/Axioma4.webp', size: 'normal' },
-    { id: 40, src: '/img/Gallery/Axioma5.webp', size: 'normal' },
-    { id: 41, src: '/img/Gallery/Axioma6.webp', size: 'normal' },
-    { id: 42, src: '/img/Gallery/Axioma7.webp', size: 'normal' },
-    { id: 43, src: '/img/Gallery/Axioma8.webp', size: 'normal' },
-    { id: 44, src: '/img/Gallery/Axioma9.webp', size: 'normal' },
-    { id: 45, src: '/img/Gallery/Axioma10.webp', size: 'normal' },
-  
-
-   
+    { id: 24, src: '/img/Gallery/24.webp', size: 'normal' },   
     { id: 26, src: '/img/Gallery/26.webp', size: 'normal' },
     { id: 27, src: '/img/Gallery/27.webp', size: 'normal' },
     { id: 28, src: '/img/Gallery/28.webp', size: 'normal' },
@@ -50,6 +37,17 @@ export default function Page() {
     { id: 33, src: '/img/Gallery/33.webp', size: 'normal' },
     { id: 34, src: '/img/Gallery/34.webp', size: 'normal' },
     { id: 35, src: '/img/Gallery/35.webp', size: 'normal' },
+
+    { id: 36, src: '/img/Gallery/Axioma1.webp', size: 'normal' },
+    { id: 37, src: '/img/Gallery/Axioma2.webp', size: 'normal' },
+    { id: 38, src: '/img/Gallery/Axioma3.webp', size: 'normal' },
+    { id: 39, src: '/img/Gallery/Axioma4.webp', size: 'normal' },
+    { id: 40, src: '/img/Gallery/Axioma5.webp', size: 'normal' },
+    { id: 41, src: '/img/Gallery/Axioma6.webp', size: 'normal' },
+    { id: 42, src: '/img/Gallery/Axioma7.webp', size: 'normal' },
+    { id: 43, src: '/img/Gallery/Axioma8.webp', size: 'normal' },
+    { id: 44, src: '/img/Gallery/Axioma9.webp', size: 'normal' },
+    { id: 45, src: '/img/Gallery/Axioma10.webp', size: 'normal' },
     
   ];
 
