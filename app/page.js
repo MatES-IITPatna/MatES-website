@@ -18,6 +18,7 @@ export default function Page() {
                 <li><a href="/">HOME</a></li>
                 <li><a href="/#about">ABOUT US</a></li>
                 <li><a href="/#events">EVENTS</a></li>
+                <li><a href="/handbook">HANDBOOK</a></li>
                 <li><a href="/gallery">GALLERY</a></li>
                 <li><a href="/team">TEAM</a></li>
               </ul>
